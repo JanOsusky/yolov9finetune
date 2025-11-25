@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['price', 'price tag']
+
+roboflow:
+  workspace: tags-pznv5
+  project: prices-ux1ef
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tags-pznv5/prices-ux1ef/dataset/3

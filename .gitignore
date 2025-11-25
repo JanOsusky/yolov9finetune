@@ -148,3 +148,9 @@ node_modules/
 
 # Not ignore image for demo
 !demo/images/*/*.png
+
+# Conda
+ Miniforge3-MacOSX-arm64.sh
+
+# Dataset
+Prices.v3i.yolov9

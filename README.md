@@ -1,3 +1,5 @@
+# My personal finetuning of Yolov9-s, thanks WongKinYin for creating this model
+
 # YOLO: Official Implementation of YOLOv9, YOLOv7, YOLO-RD
 
 [![Documentation Status](https://readthedocs.org/projects/yolo-docs/badge/?version=latest)](https://yolo-docs.readthedocs.io/en/latest/?badge=latest)
